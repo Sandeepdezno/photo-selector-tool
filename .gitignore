@@ -1,0 +1,25 @@
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#Build artifacts
+build/
+dist/
+*.spec
+
+# Virtual environments
+venv/
+*.env
+
+#Database files
+database.sqlite
+
+#IDE specific files
+.vscode/
+.idea/
+
+#OS generated files
+.DS_Store
+Thumbs.db
